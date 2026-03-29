@@ -1,0 +1,13 @@
+body {
+  padding-top: 70px;
+}
+
+.hero {
+  height: 50vh;
+  background: linear-gradient(to right, #98a8c0, #817397);
+}
+
+.card:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+}
